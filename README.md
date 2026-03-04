@@ -1,1 +1,2 @@
-## Hi there 🚀 Im Pedro Santos!
+# Hi there 🚀 Im Pedro Santos!
+** Junior Java developer!
